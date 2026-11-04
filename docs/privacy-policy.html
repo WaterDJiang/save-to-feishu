@@ -1,235 +1,124 @@
 <!DOCTYPE html>
-<html lang="zh-CN">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>隐私政策 - Save to Feishu</title>
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-        body {
-            font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Helvetica Neue', Helvetica, Arial, sans-serif;
-            line-height: 1.6;
-            color: #1d1d1f;
-            background: #f5f5f7;
-            padding: 40px 20px;
-        }
-        .container {
-            max-width: 800px;
-            margin: 0 auto;
-            background: #ffffff;
-            padding: 40px;
-            border-radius: 16px;
-            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
-        }
-        h1 {
-            font-size: 32px;
-            font-weight: 700;
-            margin-bottom: 8px;
-            color: #1d1d1f;
-        }
-        .subtitle {
-            font-size: 14px;
-            color: #86868b;
-            margin-bottom: 32px;
-        }
-        h2 {
-            font-size: 20px;
-            font-weight: 600;
-            margin-top: 32px;
-            margin-bottom: 16px;
-            color: #1d1d1f;
-        }
-        h3 {
-            font-size: 16px;
-            font-weight: 600;
-            margin-top: 24px;
-            margin-bottom: 12px;
-            color: #1d1d1f;
-        }
-        p {
-            margin-bottom: 16px;
-            color: #333;
-            line-height: 1.8;
-        }
-        ul {
-            margin-bottom: 16px;
-            padding-left: 24px;
-        }
-        li {
-            margin-bottom: 8px;
-            color: #333;
-        }
-        .highlight {
-            background: #f0f7ff;
-            padding: 16px 20px;
-            border-radius: 8px;
-            border-left: 4px solid #0071e3;
-            margin: 20px 0;
-        }
-        .contact {
-            background: #f5f5f7;
-            padding: 20px;
-            border-radius: 8px;
-            margin-top: 32px;
-        }
-        .contact h3 {
-            margin-top: 0;
-        }
-        a {
-            color: #0071e3;
-            text-decoration: none;
-        }
-        a:hover {
-            text-decoration: underline;
-        }
-        .footer {
-            text-align: center;
-            margin-top: 40px;
-            padding-top: 20px;
-            border-top: 1px solid #e5e5ea;
-            color: #86868b;
-            font-size: 14px;
-        }
-    </style>
-</head>
-<body>
-    <div class="container">
-        <h1>隐私政策</h1>
-        <p class="subtitle">最后更新日期：2026年6月13日</p>
-
-        <div class="highlight">
-            <strong>重要提示：</strong>Save to Feishu（以下简称"本扩展"）帮助用户在浏览器侧栏中整理网页，并保存到飞书、Markdown，或在 Notion 与飞书之间同步资料。本隐私政策旨在向您说明我们如何收集、使用和保护您的信息。
-        </div>
-
-        <h2>1. 信息收集</h2>
-        
-        <h3>1.1 我们收集的信息</h3>
-        <p>本扩展仅收集以下必要信息：</p>
-        <ul>
-            <li><strong>飞书应用凭证</strong>：您配置的 App ID 和 App Secret，用于访问飞书 API</li>
-            <li><strong>Notion 连接码</strong>：您主动配置的 Notion 集成 Token，用于同步 Notion 数据库</li>
-            <li><strong>AI 服务配置</strong>：您主动配置的 AI API Key、模型名和接口地址，用于调用您选择的 AI 服务</li>
-            <li><strong>表格配置信息</strong>：您设置的多维表格 ID、字段映射等配置</li>
-            <li><strong>网页内容</strong>：您选择保存的网页标题、URL、正文内容和图片链接</li>
-            <li><strong>整理信息</strong>：您在保存前填写或确认的摘要、标签、资料类型和备注</li>
-            <li><strong>本地使用状态</strong>：最近保存记录、成功保存次数和评分邀请状态，仅用于最近保存、待回顾和控制评分提示频率</li>
-        </ul>
-
-        <h3>1.2 我们不收集的信息</h3>
-        <p>我们明确不会收集以下信息：</p>
-        <ul>
-            <li>个人身份信息（姓名、邮箱、电话等）</li>
-            <li>浏览器历史记录</li>
-            <li>上传到开发者服务器的用户行为数据或分析数据</li>
-            <li>Cookie 或本地存储中的敏感数据</li>
-            <li>任何与保存网页无关的信息</li>
-        </ul>
-
-        <h2>2. 信息使用</h2>
-        
-        <h3>2.1 使用目的</h3>
-        <p>我们收集的信息仅用于以下目的：</p>
-        <ul>
-            <li>将您选择的网页内容保存到您指定的飞书多维表格</li>
-            <li>在您主动执行时，在 Notion 与飞书之间同步资料</li>
-            <li>在您主动使用 AI 信息整理时，按当前字段生成保存前建议</li>
-            <li>存储您的配置偏好，提供更好的使用体验</li>
-            <li>在浏览器本地展示最近保存、待回顾和使用里程碑提示</li>
-            <li>验证与飞书 API 的通信权限</li>
-        </ul>
-
-        <h3>2.2 数据存储</h3>
-        <ul>
-            <li>所有配置信息仅存储在您的浏览器本地（Chrome Storage），敏感连接信息会加密保存</li>
-            <li>保存的网页内容直接传输到您的飞书表格，不经过我们的服务器</li>
-            <li>Notion 同步数据直接在浏览器、飞书与 Notion 官方 API 之间传输，不经过我们的服务器</li>
-            <li>AI 信息整理默认使用 Chrome 内置能力；如果您改用自己的 API Key，网页内容和字段要求会直接发送到您配置的 AI 服务，不经过我们的服务器</li>
-            <li>自有 AI API Key 仅存储在您的浏览器本地加密配置中</li>
-            <li>最近保存记录、成功保存次数和评分选择仅存储在您的浏览器本地</li>
-            <li>共享模板只包含字段结构和整理配置，不包含凭证、资料库标识、固定值或网页内容</li>
-            <li>问题反馈仅在您主动点击后打开 GitHub，不会自动附带当前网页内容或配置</li>
-            <li>我们不会在任何服务器上存储您的数据</li>
-        </ul>
-
-        <h2>3. 信息共享</h2>
-        <p>我们承诺：</p>
-        <ul>
-            <li>不会向任何第三方出售、交易或转让您的信息</li>
-            <li>不会将您的信息发送给扩展开发者服务器</li>
-            <li>仅在您主动保存、同步或使用自有 AI 服务时，将必要数据发送到您配置的飞书、Notion 或 AI 服务</li>
-            <li>不会将您的信息用于广告或营销目的</li>
-        </ul>
-
-        <h2>4. 数据安全</h2>
-        <p>我们采取以下措施保护您的数据安全：</p>
-        <ul>
-            <li>使用 Chrome 扩展的标准安全存储机制</li>
-            <li>仅通过 HTTPS 与飞书 API 通信</li>
-            <li>仅通过 HTTPS 与 Notion API 通信</li>
-            <li>自有 AI 模式下，仅按您填写的 HTTPS 接口地址发送整理请求</li>
-            <li>不存储任何敏感凭证在代码或服务器中</li>
-            <li>遵循最小权限原则，仅请求必要的权限</li>
-        </ul>
-
-        <h2>5. 用户权利</h2>
-        <p>您拥有以下权利：</p>
-        <ul>
-            <li><strong>访问权</strong>：随时查看和修改您的配置信息</li>
-            <li><strong>删除权</strong>：通过扩展设置或卸载扩展删除所有本地数据</li>
-            <li><strong>控制权</strong>：完全控制保存哪些网页内容</li>
-        </ul>
-
-        <h2>6. 第三方服务</h2>
-        <p>本扩展使用以下第三方服务：</p>
-        <ul>
-            <li><strong>飞书开放平台</strong>：用于将数据保存到您的飞书表格
-                <br>飞书隐私政策：https://www.feishu.cn/privacy
-            </li>
-            <li><strong>Notion API</strong>：用于在您配置后同步 Notion 数据库
-                <br>Notion 隐私政策：https://www.notion.so/help/security-and-privacy
-            </li>
-            <li><strong>您配置的 AI 服务</strong>：仅在您切换到自有 API Key 模式后，用于生成 AI 信息整理结果。相关隐私条款以您选择的服务商为准。</li>
-        </ul>
-
-        <h2>7. 权限说明</h2>
-        <p>本扩展需要以下权限：</p>
-        <ul>
-            <li><strong>storage</strong>：存储您的配置信息</li>
-            <li><strong>activeTab</strong>：获取当前网页内容</li>
-            <li><strong>scripting</strong>：在网页中执行内容提取</li>
-            <li><strong>tabs</strong>：管理当前标签页以完成保存操作</li>
-            <li><strong>sidePanel</strong>：在浏览器侧栏中展示剪藏工作台</li>
-            <li><strong>contextMenus</strong>：提供右键菜单的保存入口</li>
-            <li><strong>&lt;all_urls&gt;</strong>：仅在用户主动打开侧栏或右键保存时读取当前网页内容</li>
-            <li><strong>https://open.feishu.cn/*</strong>：与飞书 API 通信</li>
-            <li><strong>https://*.feishu.cn/*</strong>：访问飞书相关页面</li>
-            <li><strong>https://api.notion.com/*</strong>：与 Notion API 通信</li>
-            <li><strong>https://*.qpic.cn/*</strong>、<strong>https://*.qlogo.cn/*</strong>：访问公众号图片资源</li>
-        </ul>
-
-        <h2>8. 政策更新</h2>
-        <p>我们可能会不时更新本隐私政策。任何更改将在本页面发布，并更新"最后更新日期"。建议您定期查看本政策以了解最新信息。</p>
-
-        <h2>9. 儿童隐私</h2>
-        <p>本扩展不面向13岁以下儿童。我们不会故意收集13岁以下儿童的个人信息。</p>
-
-        <div class="contact">
-            <h3>联系我们</h3>
-            <p>如果您对本隐私政策有任何疑问或建议，请通过以下方式联系我们：</p>
-            <ul>
-                <li>GitHub Issues：<a href="https://github.com/WaterDJiang/save-to-feishu/issues" target="_blank">https://github.com/WaterDJiang/save-to-feishu/issues</a></li>
-                <li>项目主页：<a href="https://github.com/WaterDJiang/save-to-feishu" target="_blank">https://github.com/WaterDJiang/save-to-feishu</a></li>
-            </ul>
-        </div>
-
-        <div class="footer">
-            <p>© 2026 Save to Feishu. 保留所有权利。</p>
-            <p><a href="https://github.com/WaterDJiang/save-to-feishu">GitHub 项目主页</a></p>
-        </div>
-    </div>
-</body>
-</html>
+<html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>隐私政策 - Save to Feishu</title><style>body{font:16px/1.8 system-ui,sans-serif;color:#162740;background:#f5f7fb;margin:0;padding:24px}main{max-width:800px;margin:auto;background:#fff;padding:32px;border-radius:16px}h1{font-size:28px}h2{font-size:21px;margin-top:32px}h3{font-size:18px}p,li{overflow-wrap:anywhere}code{background:#edf1f8;padding:2px 4px}@media(max-width:600px){main{padding:20px}}</style></head><body><main>
+<h1>隐私政策</h1>
+<p><strong>最后更新日期：2026年11月4日</strong></p>
+<h2>概述</h2>
+<p>Save to Feishu（以下简称&quot;本扩展&quot;）是一款适用于 Chrome、Microsoft Edge 和 Firefox 的浏览器扩展，帮助用户在浏览器侧栏中整理网页内容，并保存到飞书多维表格、飞书文档或 Markdown。我们高度重视用户隐私保护，本隐私政策旨在向您说明我们如何收集、使用和保护您的信息。</p>
+<h2>信息收集</h2>
+<h3>我们收集的信息</h3>
+<p>本扩展在用户打开剪藏界面、使用右键保存、同步、AI 整理，或主动启用本机连接并发起 CLI 采集时，仅处理以下必要信息；开发者不接收这些信息：</p>
+<ul>
+<li><strong>飞书应用凭证</strong>：您配置的 App ID 和 App Secret，用于访问飞书 API</li>
+<li><strong>Notion 连接码</strong>：您主动配置的 Notion 集成 Token，用于同步 Notion 数据库</li>
+<li><strong>AI 服务配置</strong>：您主动配置的 AI API Key、模型名和接口地址，用于调用您选择的 AI 服务</li>
+<li><strong>表格配置信息</strong>：您设置的多维表格 ID、字段映射等配置</li>
+<li><strong>网页内容</strong>：您选择保存的网页标题、URL、正文内容和图片链接</li>
+<li><strong>整理信息</strong>：您在保存前填写或确认的摘要、标签、资料类型和备注</li>
+<li><strong>本地使用状态</strong>：最近保存记录、成功保存次数和评分邀请状态，仅用于最近保存、待回顾和控制评分提示频率</li>
+</ul>
+<h3>我们不收集的信息</h3>
+<p>我们明确<strong>不会</strong>收集以下信息：</p>
+<ul>
+<li>不单独收集用户身份档案；用户选择的网页或备注可能含姓名等个人信息，按网站内容处理</li>
+<li>不查询浏览器历史数据库或持续记录浏览行为；仅处理用户选定网页的 URL 和来源链接</li>
+<li>上传到开发者服务器的用户行为数据或分析数据</li>
+<li>不提取或导出网站 Cookie、网站本地存储或登录凭证；浏览器访问原站和配图时可正常携带已有会话</li>
+<li>任何与保存网页无关的信息</li>
+</ul>
+<h2>信息使用</h2>
+<h3>使用目的</h3>
+<p>我们收集的信息仅用于以下目的：</p>
+<ul>
+<li>将您选择的网页内容保存到您指定的飞书多维表格</li>
+<li>在您主动执行时，在 Notion 与飞书之间同步资料</li>
+<li>在您主动使用 AI 信息整理时，按当前字段生成保存前建议</li>
+<li>存储您的配置偏好，提供更好的使用体验</li>
+<li>在浏览器本地展示最近保存、待回顾和使用里程碑提示</li>
+<li>验证与飞书 API 的通信权限</li>
+</ul>
+<h3>数据存储</h3>
+<ul>
+<li>所有配置信息仅存储在浏览器扩展本地存储中，敏感连接信息会加密保存</li>
+<li>保存的网页内容直接传输到您的飞书表格，<strong>不经过我们的服务器</strong></li>
+<li>Notion 同步数据直接在浏览器、飞书与 Notion 官方 API 之间传输，<strong>不经过我们的服务器</strong></li>
+<li>AI 信息整理默认使用 Chrome 内置能力；如果您改用自己的 API Key，网页内容和字段要求会直接发送到您配置的 AI 服务，<strong>不经过我们的服务器</strong></li>
+<li>自有 AI API Key 仅存储在您的浏览器本地加密配置中</li>
+<li>最近保存记录、成功保存次数和评分选择仅存储在您的浏览器本地</li>
+<li>共享模板只包含字段结构和整理配置，不包含凭证、资料库标识、固定值或网页内容</li>
+<li>问题反馈仅在您主动点击后打开 GitHub，不会自动附带当前网页内容或配置</li>
+<li>我们不会在任何服务器上存储您的数据</li>
+</ul>
+<h2>信息共享</h2>
+<p>我们承诺：</p>
+<ul>
+<li><strong>不会</strong>出售您的信息或为广告、信用评估使用或转移信息</li>
+<li><strong>不会</strong>将您的信息发送给扩展开发者服务器</li>
+<li>按您触发的操作，将必要凭证和内容直接发送到您配置的飞书、Notion 或自有 AI 服务；可选本机采集将内容通过 Native Messaging 发送给本机工具并写入授权目录</li>
+<li><strong>不会</strong>将您的信息用于广告或营销目的</li>
+</ul>
+<h2>数据安全</h2>
+<p>我们采取以下措施保护您的数据安全：</p>
+<ul>
+<li>使用 Chrome 扩展的标准安全存储机制</li>
+<li>仅通过 HTTPS 与飞书 API 通信</li>
+<li>仅通过 HTTPS 与 Notion API 通信</li>
+<li>自有 AI 模式下，仅按您填写的 HTTPS 接口地址发送整理请求</li>
+<li>不存储任何敏感凭证在代码或服务器中</li>
+<li>遵循最小权限原则，仅请求必要的权限</li>
+</ul>
+<h2>用户权利</h2>
+<p>您拥有以下权利：</p>
+<ul>
+<li><strong>访问权</strong>：随时查看和修改您的配置信息</li>
+<li><strong>删除权</strong>：通过扩展设置清理相应记录或卸载扩展删除浏览器扩展数据；已下载文件、本机工具、Skill、幂等记录和已保存到第三方服务的内容须单独删除</li>
+<li><strong>控制权</strong>：完全控制保存哪些网页内容</li>
+</ul>
+<h2>第三方服务</h2>
+<p>本扩展使用以下第三方服务：</p>
+<ul>
+<li><strong>飞书开放平台</strong>：用于将数据保存到您的飞书表格</li>
+</ul>
+<p>  - 飞书隐私政策：https://www.feishu.cn/privacy</p>
+<ul>
+<li><strong>Notion API</strong>：用于在您配置后同步 Notion 数据库</li>
+</ul>
+<p>  - Notion 隐私政策：https://www.notion.so/help/security-and-privacy</p>
+<ul>
+<li><strong>您配置的 AI 服务</strong>：仅在您切换到自有 API Key 模式后，用于生成 AI 信息整理结果。相关隐私条款以您选择的服务商为准。</li>
+</ul>
+<h2>权限说明</h2>
+<p>本扩展需要以下权限：</p>
+<ul>
+<li><code>storage</code>：存储配置、保存记录、连接开关、输出目录、安装准备状态和最近任务摘要</li>
+<li><code>activeTab</code>：获取当前网页内容</li>
+<li><code>scripting</code>：在打开的剪藏界面、右键操作或显式 CLI 任务中执行页面提取和浏览器会话内图片读取</li>
+<li><code>tabs</code>：识别剪藏页面；CLI 任务只创建、管理自己的非活动标签页</li>
+<li><code>contextMenus</code>：提供用户主动触发的右键剪藏入口</li>
+<li><code>&lt;all_urls&gt;</code>：支持提取用户选择的站点和配图，以及访问用户配置的服务接口；不持续监控网页</li>
+<li><code>nativeMessaging</code>（可选、默认关闭）：经用户主动授权连接本机配套工具；Firefox 使用原生侧栏而非 Chrome sidePanel</li>
+<li><code>sidePanel</code>：在浏览器侧栏中展示剪藏工作台</li>
+<li><code>alarms</code>：定时刷新浏览器工具栏上的到期回顾数量提醒，仅读取本地保存记录，不上传任何数据</li>
+<li><code>https://open.feishu.cn/*</code>：与飞书 API 通信</li>
+<li><code>https://api.notion.com/*</code>：与 Notion API 通信</li>
+</ul>
+<h2>政策更新</h2>
+<p>我们可能会不时更新本隐私政策。任何更改将在本页面发布，并更新&quot;最后更新日期&quot;。建议您定期查看本政策以了解最新信息。</p>
+<h2>儿童隐私</h2>
+<p>本扩展不面向13岁以下儿童。我们不会故意收集13岁以下儿童的个人信息。</p>
+<h2>联系我们</h2>
+<p>如果您对本隐私政策有任何疑问或建议，请通过以下方式联系我们：</p>
+<ul>
+<li>GitHub Issues：https://github.com/WaterDJiang/save-to-feishu/issues</li>
+<li>项目主页：https://github.com/WaterDJiang/save-to-feishu</li>
+</ul>
+<p><strong>使用本扩展即表示您同意本隐私政策的条款。如果您不同意，请勿使用本扩展。</strong></p>
+<h2>可选 Agent 本机连接（2026年11月4日补充）</h2>
+<p>默认关闭。用户在设置中授权 nativeMessaging 并启用后，显式 CLI capture 会打开任务专用标签页，沿用浏览器会话读取网页标题、作者、原始日期、正文和配图；通过仅允许指定扩展的 Native Messaging host 写入用户安装时授权、调用时指定的本机目录。不开放公网或 TCP 接口，不调用 AI，不提取、打印或向本机工具导出 Cookie、飞书凭证、Notion Token 或 AI Key。网页及图片仍会按浏览器会话向原站/图片站点请求。</p>
+<p>扩展本地仅保存连接开关、连接状态和最近任务摘要；正文、图片和来源元数据保存于用户指定内容包，本机幂等记录保存请求 ID、URL、输出目录与状态，无默认过期，不上传开发者服务器。关闭连接停止后续采集并取消进行中的提取；不会删除已保存文件和本机安装。卸载与清理方式见 docs/agent-capture-help.md。</p>
+<h2>Agent 配套安装引导（0.7.0）</h2>
+<p>用户点击复制安装提示词时，扩展发起下载安装材料；它随扩展内置，包含本机工具与 Skill 源码，不向远端服务取代码。提示词仅含浏览器类别、扩展 ID、插件版本、安装文件校验值和用户填写的输出目录，不附带当前网页、历史或插件凭证。用户将提示词发给自己的 Agent 时，以上参数由该 Agent 按其配置处理。</p>
+<p>扩展在本地保存输出目录与“提示词已准备”的状态，用于继续安装引导，不探测 Agent 私有配置，不将提示词准备/浏览器连接冒充 Skill 已安装。安装器只接受本机调用，保留不同内容的同名 Skill；新增授权目录需明确确认。浏览器本机通信权限仍由用户单独点击启用，复制提示词不会自动开启。</p>
+<h2>保留期限与本机清理</h2>
+<p>浏览器配置和最近保存记录保留至用户主动清理或卸载扩展；本机请求记录与内容包无自动到期。关闭 Agent 连接不会删除文件或卸载组件。清理时先关闭连接，按 install/doctor 返回的 manifestPath 删除本能力的 Native Messaging 清单，再删除本能力的 <code>~/.save-to-feishu-agent</code>（自定义目录以实际配置为准）和个人技能目录内的 <code>save-to-feishu-capture</code>。已保存内容包及第三方服务中的资料由用户单独管理，不要删除其他工具的清单或目录。</p>
+<p>本机配套能力目前支持 macOS/Linux、Node.js 22.14+；Windows 与移动端不支持本机配套安装，原有手动剪藏不依赖它。将安装提示词或内容包交给第三方 Agent 后，由该 Agent 的服务条款、权限与用户操作决定后续处理；扩展不自动把内容发送给 Agent 或 AI。</p>
+</main></body></html>
